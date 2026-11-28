@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-BpDlUree.js","assets/persist-JfMUaxpN.js","assets/rolldown-runtime-DK3Fl9T5.js","assets/voyagecompanion-qUh7G0E9.js","assets/i18n-_JC3S0kS.js","assets/preload-helper-GUfvy5U8.js","assets/three.module-D77Jldhi.js"])))=>i.map(i=>d[i]);
+import{zt as e}from"./persist-JfMUaxpN.js";import{t}from"./preload-helper-GUfvy5U8.js";var n=e(`InAppReview`,{web:()=>t(()=>import(`./web-BpDlUree.js`).then(e=>new e.InAppReviewWeb),__vite__mapDeps([0,1,2,3,4,5,6]))});export{n as InAppReview};
