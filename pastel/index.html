@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#171145" />
+  <meta name="description" content="A cozy toy-room puzzle: drop, match, and tumble through the toybox with Capy." />
+  <meta property="og:title" content="Trumble" />
+  <meta property="og:description" content="A cozy toy-room puzzle: drop, match, and tumble through the toybox with Capy." />
+  <meta property="og:image" content="https://trumble.kalibrio.com/assets/icons/app_icon.png" />
+  <meta property="og:url" content="https://trumble.kalibrio.com/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/icons/favicon-96.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Trumble</title>
+  <!-- No landing bounce (owner, Nov 12 2026): the root opens the game directly.
+       /landing/ still exists as a page but nothing redirects to it. -->
+  <script type="module" crossorigin src="/pastel/assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/hooks-BbFZ9WBK.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/rolldown-runtime-DK3Fl9T5.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/i18n-Boz_GODJ.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/preload-helper-DRICW7Ol.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/three.module-D77Jldhi.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/voyagecompanion-C1vXhw0E.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/persist-B9i6D2BI.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/levels-BxlPer09.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/feel-BC-QogZT.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/companioneyes-D17IesjR.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/gameaudio-DZ4zPlzq.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/analytics-CDWNZtGO.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/cheerword-CZB3A3ha.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/pacing-DSSQjsuG.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/navicons-Da0gdv2r.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/rules-BZX4D-jj.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/rules-D4edmzqm.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/levelmode-hbaUCJUG.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/leveldraft-fff7eJAz.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/rules-DYioqkH-.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/levels-CmkBr6wk.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/levels-CQ998gjw.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/endless-BvkSi98W.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/levels-D90uVoOz.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/endless-Bcn2ReMs.js"></script>
+  <script type="module" crossorigin src="/pastel/assets/main--12jsyau.js"></script>
+  <link rel="stylesheet" crossorigin href="/pastel/assets/hooks-DqHLvaK0.css">
+  <link rel="stylesheet" crossorigin href="/pastel/assets/main-3ElQ5wPc.css">
+</head>
+<body>
+  <!-- FTUE (onboarding, plan 6 / O1): the first paint is the game's own lit
+       hand-off veil, not a blank page, while the bundle boots; main.ts
+       lifts it as soon as the first screen (Level 1's card or the hub) is up -->
+  <div id="boot-veil" aria-hidden="true" style="position:fixed;inset:0;z-index:8999;pointer-events:none;background:radial-gradient(circle 230px at 50% 36%,rgba(255,236,180,.5) 0%,rgba(255,204,120,.26) 40%,rgba(255,170,90,0) 100%),linear-gradient(180deg,#6c6197 0%,#554c7a 48%,#3c355d 100%);transition:opacity 220ms ease-out"></div>
+  <script>setTimeout(function () { var v = document.getElementById('boot-veil'); if (v) v.remove(); }, 12000);</script>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="ui"></div>
+  </div>
+</body>
+</html>
