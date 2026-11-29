@@ -227,7 +227,8 @@
                 "mix": 50
             },
             "primary": "d7",
-            "guard": "d1"
+            "guard": "d1",
+            "start": "2026-11-29"
         },
         "goal_size": {
             "arms": {
@@ -235,7 +236,8 @@
                 "lean": 33,
                 "short": 33
             },
-            "primary": "d7"
+            "primary": "d7",
+            "start": "2026-11-29"
         },
         "start_mode": {
             "arms": {
