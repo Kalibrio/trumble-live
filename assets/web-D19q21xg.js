@@ -1,0 +1,1 @@
+import{Rt as e}from"./persist-B8jqcj2f.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
