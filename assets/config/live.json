@@ -357,9 +357,26 @@
                 "Indigo Batik",
                 "Cat",
                 "Jade Stage"
+            ],
+            "boards": [
+                "Archon",
+                "Athena",
+                "Chobo",
+                "Crusader",
+                "Foxglove",
+                "Gigus",
+                "Overseer",
+                "Summoner",
+                "Woodblock",
+                "Volcanic Forge",
+                "Midnight Masquerade",
+                "Noir",
+                "Blue Porcelain",
+                "Art Deco",
+                "Indigo Batik"
             ]
         },
-        "_hideDoc": "Owner Nov 29: tile sets deleted from the Collection (owners keep them; boards of the same name stay).",
+        "_hideDoc": "Owner Nov 29: tile sets deleted from the Collection (owners keep them; boards of the same name stay). Owner Dec 2: the boards of the deleted sets go too (the 8 Gigaverse characters incl. Foxglove + Woodblock, Volcanic Forge, Midnight Masquerade, Noir, Blue Porcelain, Art Deco, Indigo Batik); owners keep them.",
         "_doc": "playbook #23 (owner ON, Nov 12): the meta audit's price proposal, 1000 -> 600 coins, to close the L24->L35 and L48->L58 unlock gaps. Nothing owned is ever taken back. Playbook #5 (owner Nov 12): Candy Shop tiles UNLOCK BY SHARING (unlock share, CTA from L6; was 1,500 coins at L44): a completed share grants it once per device (docs/playbook/growth/NOTES.md).",
         "items": {
             "tiles": {
