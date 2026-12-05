@@ -423,6 +423,7 @@
         }
     },
     "slim": {
+        "base": "https://trumble-cdn.kalibrio.com/",
         "enabled": true,
         "persist": true,
         "prefetch": [],
