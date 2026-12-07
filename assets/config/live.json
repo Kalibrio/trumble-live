@@ -688,7 +688,8 @@
                     }
                 }
             ]
-        }
+        },
+        "holdout": 10
     },
     "liveUpdate": {
         "enabled": true,
