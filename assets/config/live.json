@@ -447,7 +447,248 @@
         "softAsk": true,
         "widget": false,
         "lapsedIcon": false,
-        "livesFull": true
+        "livesFull": true,
+        "copy": {
+            "usual": [
+                {
+                    "id": "usual-a",
+                    "w": 1,
+                    "title": {
+                        "en": "Your board is ready",
+                        "fr": "Ton plateau t’attend",
+                        "es": "Tu tablero está listo",
+                        "de": "Dein Spielfeld wartet",
+                        "it": "Il tuo tabellone è pronto",
+                        "pt-BR": "Seu tabuleiro está pronto",
+                        "ja": "盤面の準備ができました",
+                        "ko": "보드가 준비됐어요",
+                        "zh-Hans": "你的棋盘已就绪"
+                    },
+                    "body": {
+                        "en": "A fresh level is waiting. One quick round?",
+                        "fr": "Un nouveau niveau t’attend. Une petite partie ?",
+                        "es": "Te espera un nivel nuevo. ¿Una partida rápida?",
+                        "de": "Ein neues Level wartet. Eine schnelle Runde?",
+                        "it": "Ti aspetta un nuovo livello. Una partita veloce?",
+                        "pt-BR": "Um nível novo está esperando. Uma partida rápida?",
+                        "ja": "新しいレベルが待っています。ちょっと遊ぶ？",
+                        "ko": "새 레벨이 기다려요. 한 판 할까요?",
+                        "zh-Hans": "新关卡在等你。来一局吗？"
+                    }
+                },
+                {
+                    "id": "usual-reset",
+                    "w": 1,
+                    "title": {
+                        "en": "Time to reset your brain?",
+                        "fr": "Envie de reposer ton cerveau ?",
+                        "es": "¿Hora de resetear tu mente?",
+                        "de": "Zeit, den Kopf freizubekommen?",
+                        "it": "È ora di resettare la mente?",
+                        "pt-BR": "Hora de resetar a mente?",
+                        "ja": "頭をリセットする時間？",
+                        "ko": "머리를 리셋할 시간?",
+                        "zh-Hans": "该让大脑放空一下了？"
+                    },
+                    "body": {
+                        "en": "One calm level, two minutes. Back to your day lighter.",
+                        "fr": "Un niveau calme, deux minutes. Et tu repars plus léger.",
+                        "es": "Un nivel tranquilo, dos minutos. Y vuelves más ligero.",
+                        "de": "Ein ruhiges Level, zwei Minuten. Danach geht's leichter weiter.",
+                        "it": "Un livello tranquillo, due minuti. E riparti più leggero.",
+                        "pt-BR": "Um nível tranquilo, dois minutos. E você volta mais leve.",
+                        "ja": "静かな1レベル、2分だけ。心が軽くなります。",
+                        "ko": "차분한 한 판, 2분이면 충분해요. 한결 가벼워질 거예요.",
+                        "zh-Hans": "一个轻松的关卡，两分钟。回来时更轻松。"
+                    }
+                },
+                {
+                    "id": "usual-flow",
+                    "w": 1,
+                    "title": {
+                        "en": "Get in flow",
+                        "fr": "Entre dans le flow",
+                        "es": "Entra en flow",
+                        "de": "Komm in den Flow",
+                        "it": "Entra nel flow",
+                        "pt-BR": "Entre no flow",
+                        "ja": "フローに入ろう",
+                        "ko": "몰입할 시간",
+                        "zh-Hans": "进入心流"
+                    },
+                    "body": {
+                        "en": "Play one level and let the rest of the day go quiet.",
+                        "fr": "Joue un niveau et laisse le reste de la journée se taire.",
+                        "es": "Juega un nivel y deja que el resto del día se calme.",
+                        "de": "Spiel ein Level und lass den Rest des Tages leise werden.",
+                        "it": "Gioca un livello e lascia che il resto della giornata si calmi.",
+                        "pt-BR": "Jogue um nível e deixe o resto do dia ficar em silêncio.",
+                        "ja": "1レベル遊んで、まわりの音を静かに。",
+                        "ko": "한 판 플레이하고 나머지 하루는 잠시 잊어요.",
+                        "zh-Hans": "玩一关，让今天的其他事都安静下来。"
+                    }
+                },
+                {
+                    "id": "usual-dream",
+                    "w": 1,
+                    "title": {
+                        "en": "Create your dream level",
+                        "fr": "Crée le niveau de tes rêves",
+                        "es": "Crea el nivel de tus sueños",
+                        "de": "Bau dein Traumlevel",
+                        "it": "Crea il livello dei tuoi sogni",
+                        "pt-BR": "Crie o nível dos seus sonhos",
+                        "ja": "夢のレベルをつくろう",
+                        "ko": "꿈의 레벨을 만들어 봐요",
+                        "zh-Hans": "创造你的梦想关卡"
+                    },
+                    "body": {
+                        "en": "Build mode is open. Make a board only you could think of.",
+                        "fr": "Le mode Création est ouvert. Invente un plateau que toi seul pouvais imaginer.",
+                        "es": "El modo Crear está abierto. Haz un tablero que solo a ti se te ocurriría.",
+                        "de": "Der Bau-Modus ist offen. Erschaffe ein Brett, auf das nur du kommst.",
+                        "it": "La modalità Crea è aperta. Fai un tabellone che solo tu potevi immaginare.",
+                        "pt-BR": "O modo Criar está aberto. Faça um tabuleiro que só você imaginaria.",
+                        "ja": "ビルドモードが開いています。あなたにしか思いつかないボードを。",
+                        "ko": "빌드 모드가 열렸어요. 나만 떠올릴 수 있는 보드를 만들어 봐요.",
+                        "zh-Hans": "建造模式已开放。做一个只有你想得到的棋盘。"
+                    }
+                },
+                {
+                    "id": "usual-breathe",
+                    "w": 1,
+                    "title": {
+                        "en": "Take a breath, drop a block",
+                        "fr": "Respire, pose un bloc",
+                        "es": "Respira, suelta un bloque",
+                        "de": "Durchatmen, Block setzen",
+                        "it": "Respira, posa un blocco",
+                        "pt-BR": "Respire, solte um bloco",
+                        "ja": "深呼吸して、ブロックをひとつ",
+                        "ko": "숨 한 번, 블록 하나",
+                        "zh-Hans": "深呼吸，放下一个方块"
+                    },
+                    "body": {
+                        "en": "A small win is the best way to clear your head.",
+                        "fr": "Une petite victoire, c'est le meilleur moyen de se vider la tête.",
+                        "es": "Una pequeña victoria es la mejor forma de despejar la mente.",
+                        "de": "Ein kleiner Sieg macht den Kopf am besten frei.",
+                        "it": "Una piccola vittoria è il modo migliore per svuotare la testa.",
+                        "pt-BR": "Uma pequena vitória é o melhor jeito de clarear a mente.",
+                        "ja": "小さな勝利が、いちばんの気分転換。",
+                        "ko": "작은 승리가 머리를 비우는 가장 좋은 방법이에요.",
+                        "zh-Hans": "一个小胜利，最能让头脑清爽。"
+                    }
+                },
+                {
+                    "id": "usual-sharper",
+                    "w": 1,
+                    "title": {
+                        "en": "Your brain loves a puzzle",
+                        "fr": "Ton cerveau adore les puzzles",
+                        "es": "A tu cerebro le encantan los puzles",
+                        "de": "Dein Gehirn liebt Rätsel",
+                        "it": "Il tuo cervello ama i puzzle",
+                        "pt-BR": "Seu cérebro adora quebra-cabeças",
+                        "ja": "脳はパズルが大好き",
+                        "ko": "뇌는 퍼즐을 좋아해요",
+                        "zh-Hans": "你的大脑喜欢谜题"
+                    },
+                    "body": {
+                        "en": "Give it one today. You're sharper than you were yesterday.",
+                        "fr": "Offre-lui en un aujourd'hui. Tu es plus vif qu'hier.",
+                        "es": "Dale uno hoy. Estás más ágil que ayer.",
+                        "de": "Gönn ihm heute eins. Du bist schärfer als gestern.",
+                        "it": "Regalagliene uno oggi. Sei più sveglio di ieri.",
+                        "pt-BR": "Dê um a ele hoje. Você está mais afiado que ontem.",
+                        "ja": "今日もひとつどうぞ。昨日よりも冴えています。",
+                        "ko": "오늘도 하나 선물해요. 어제보다 더 예리해졌어요.",
+                        "zh-Hans": "今天给它一个吧。你比昨天更敏锐了。"
+                    }
+                }
+            ],
+            "churn": [
+                {
+                    "id": "churn-a",
+                    "w": 1,
+                    "gift": true,
+                    "title": {
+                        "en": "Capy misses you",
+                        "fr": "Capy s’ennuie de toi",
+                        "es": "Capy te echa de menos",
+                        "de": "Capy vermisst dich",
+                        "it": "Capy sente la tua mancanza",
+                        "pt-BR": "Capy está com saudade",
+                        "ja": "Capyがさみしがっています",
+                        "ko": "Capy가 보고 싶어 해요",
+                        "zh-Hans": "Capy想你了"
+                    },
+                    "body": {
+                        "en": "Come back: a welcome-back gift is waiting.",
+                        "fr": "Reviens : un cadeau de retour t’attend.",
+                        "es": "Vuelve: te espera un regalo de bienvenida.",
+                        "de": "Komm zurück: Ein Willkommensgeschenk wartet.",
+                        "it": "Torna: ti aspetta un regalo di bentornato.",
+                        "pt-BR": "Volte: um presente de boas-vindas está esperando.",
+                        "ja": "おかえりギフトが待っています。",
+                        "ko": "돌아오세요: 복귀 선물이 기다려요.",
+                        "zh-Hans": "回来吧：回归礼物在等你。"
+                    }
+                },
+                {
+                    "id": "churn-b",
+                    "w": 0,
+                    "title": {
+                        "en": "Capy misses you",
+                        "fr": "Capy s’ennuie de toi",
+                        "es": "Capy te echa de menos",
+                        "de": "Capy vermisst dich",
+                        "it": "Capy sente la tua mancanza",
+                        "pt-BR": "Capy está com saudade",
+                        "ja": "Capyがさみしがっています",
+                        "ko": "Capy가 보고 싶어 해요",
+                        "zh-Hans": "Capy想你了"
+                    },
+                    "body": {
+                        "en": "Come back for a quick round.",
+                        "fr": "Reviens pour une petite partie.",
+                        "es": "Vuelve para una partida rápida.",
+                        "de": "Komm zurück auf eine schnelle Runde.",
+                        "it": "Torna per una partita veloce.",
+                        "pt-BR": "Volte para uma partida rápida.",
+                        "ja": "ちょっと一局どう？",
+                        "ko": "한 판 하러 오세요.",
+                        "zh-Hans": "回来玩一局吧。"
+                    }
+                },
+                {
+                    "id": "churn-calm",
+                    "w": 1,
+                    "title": {
+                        "en": "Your calm corner is still here",
+                        "fr": "Ton coin de calme t'attend",
+                        "es": "Tu rincón de calma sigue aquí",
+                        "de": "Deine ruhige Ecke ist noch da",
+                        "it": "Il tuo angolo di calma è ancora qui",
+                        "pt-BR": "Seu cantinho de calma ainda está aqui",
+                        "ja": "あなたの静かな場所はここに",
+                        "ko": "당신의 쉼터는 그대로예요",
+                        "zh-Hans": "你的宁静角落还在"
+                    },
+                    "body": {
+                        "en": "No rush. One level whenever you're ready.",
+                        "fr": "Rien ne presse. Un niveau quand tu veux.",
+                        "es": "Sin prisa. Un nivel cuando quieras.",
+                        "de": "Kein Stress. Ein Level, wann immer du willst.",
+                        "it": "Nessuna fretta. Un livello quando vuoi.",
+                        "pt-BR": "Sem pressa. Um nível quando quiser.",
+                        "ja": "急がなくて大丈夫。好きなときに1レベル。",
+                        "ko": "서두르지 않아도 돼요. 원할 때 한 판.",
+                        "zh-Hans": "不急。准备好了就来一关。"
+                    }
+                }
+            ]
+        }
     },
     "liveUpdate": {
         "enabled": true,
