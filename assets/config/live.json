@@ -577,11 +577,5 @@
         "post": true,
         "sampleRate": 1
     },
-    "levelArms": {
-        "start_mode.merge": {
-            "1-20": {
-                "mode": "merge"
-            }
-        }
-    }
+    "levelArms": {}
 }
