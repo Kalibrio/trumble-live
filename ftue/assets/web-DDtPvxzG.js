@@ -1,0 +1,1 @@
+import{zt as e}from"./persist-DGY20Som.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
