@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-BdFP2KMH.js","assets/dist-C5suvwuS.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-DPp7Mvp1.js";import{r as t}from"./dist-C5suvwuS.js";var n=t(`InAppReview`,{web:()=>e(()=>import(`./web-BdFP2KMH.js`).then(e=>new e.InAppReviewWeb),__vite__mapDeps([0,1]))});export{n as InAppReview};

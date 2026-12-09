@@ -1,0 +1,2 @@
+import{C as e,u as t}from"./generated-CFVTDAvU.js";var n=[{field:`i2Weight`,type:e.I2,label:`2-tile bar`,diagram:`■ ■`},{field:`i3Weight`,type:e.I3,label:`3-tile bar`,diagram:`■ ■ ■`},{field:`reverseXWeight`,type:e.ReverseX,label:`Reversed X`,diagram:`· ■
+■ ·`}];function r(e){let r=[...t.boxProbabilities];for(let{field:t,type:i}of n){let n=e?.[t];typeof n==`number`&&Number.isFinite(n)&&n>0&&r.push([i,n])}return r}export{r as n,n as t};
