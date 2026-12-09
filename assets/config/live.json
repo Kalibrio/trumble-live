@@ -320,7 +320,7 @@
         "vsEndlessMerge": true,
         "vsEndlessMergeFromLevel": 54,
         "vsEndless2048": true,
-        "vsEndless2048FromLevel": 60
+        "vsEndless2048FromLevel": 60, "jam": true, "jamFromLevel": 26
     },
     "collection": {
         "hide": {
