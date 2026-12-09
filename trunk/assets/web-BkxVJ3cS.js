@@ -1,0 +1,1 @@
+import{zt as e}from"./persist-8LSXLsRr.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
