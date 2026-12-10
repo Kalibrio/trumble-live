@@ -1,5 +1,6 @@
 {
   "version": 3,
+  "api": "https://trumble-api.kalibrio.com/",
   "adUnits": {
     "interstitial": "ca-app-pub-4589558338811760/3357067636",
     "rewarded": "ca-app-pub-4589558338811760/8581474150",
