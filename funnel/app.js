@@ -1,10 +1,10 @@
 // FUNNEL DASHBOARD — the page (trumble.kalibrio.com/funnel/). Reads the
-// viewer-key endpoint ?a=ftue-cube on tristris-api only; every number comes
+// viewer-key endpoint ?a=ftue-cube on trumble-api only; every number comes
 // from funnel.js (pure, tested). The key lives in this browser's
 // localStorage; "Forget key" removes it.
 import { DIMS, dimValues, presetRange, view } from './funnel.js';
 
-const API = 'https://tristris-api.kalibrio.com/?a=ftue-cube&key=';
+const API = 'https://trumble-api.kalibrio.com/?a=ftue-cube&key=';
 const KEY = 'trumble.funnel.key';
 const $ = (id) => document.getElementById(id);
 const store = {
